@@ -1,7 +1,7 @@
 ﻿{
-    "version": "3.0.6",
+    "version": "3.0.7",
     "url": "https://xiushi.xyz/XIUman.zip",
-    "desc": "3.0.6：无限画布新增 LibTV Seedream 5.5（1.5K/2K/3K、8 种比例、最多 10 张参考图）；下架 Nano Banana Pro、Nano Banana 2.1 和 Lib Image 2.6 Fast，保留 Nano Banana 2、GPT Image 2、GPT Image 2.5 和 Lib Image 2.6 Pro；已选下架模型的节点和快捷操作自动换成同渠道替代模型。",
-    "size": 25416507,
-    "sha256": "22D2F1DE36B4942CD6AB9E9968CDB1C2EBDB7D7271D872A7B8A0150EBF5A9FCA"
+    "desc": "3.0.7：无限画布新增即梦 Seedream 5.5、Seedream 5.0 Pro、Seedream 5.0 Flash 三个图片模型，支持文生图和图生图、最多 10 张参考图；使用即梦画布 CLI 的登录账号，无需 API Key，图片同步到即梦同名画布；单张图片设积分上限，报价超出时不提交。",
+    "size": 25432221,
+    "sha256": "2D5F53869FEA4536279C68229745A07A29897E204B313F64F9EF017B07EBAF08"
 }
