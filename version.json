@@ -1,7 +1,7 @@
 ﻿{
-    "version": "3.0.31",
+    "version": "3.0.32",
     "url": "https://xiushi.xyz/XIUman.zip",
-    "desc": "3.0.31：项目的「导入」「导出」菜单去掉了 Excel 方式，保留文本导入导出和视频/图片导出。",
-    "size": 72324548,
-    "sha256": "F823B6F12CD1EA26C406CE69A8CEFFD38FFB780F4231315148DEF1382C959E32"
+    "desc": "3.0.32：即梦 CLI 新增 Seedance 2.6 / 2.6 Flash / HappyWan（最长 45 秒），小云雀新增 Seedance 2.5 Flash；即梦画布授权改为显示可复制的链接；修复 Dreamina CLI 无法更新和弹出菜单背景透明的问题；首页切换更流畅，配音设置长文本不再撑破页面。",
+    "size": 72341388,
+    "sha256": "7897398EF84567DB0A4590879FB68ACEEC76E5499F6AEB37189975D73A9B8A05"
 }
