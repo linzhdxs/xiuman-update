@@ -1,8 +1,8 @@
 ﻿{
-    "version": "3.0.41",
+    "version": "3.0.42",
     "url": "https://xiushi.xyz/XIUman.zip",
-    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.41/XIUman.zip",
-    "desc": "3.0.41：修复分镜未改动、未锁定时改写结果仍被提示「被修改或锁定」而无法写回的问题；改写没写回或一键改写跳过分镜时说明具体原因和分镜号；工具栏一键改写可改写正在生成的分镜；「提示词改写」页并入「审核重试」页。",
-    "size": 72584114,
-    "sha256": "4CEFDAB888EAEFB78CF17E025C09C68E7F62869C2690348A67CC12CC47CCAE23"
+    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.42/XIUman.zip",
+    "desc": "3.0.42：即梦 CLI 不再分开设置文生视频和图生视频模型，改成一个「模型」选项，有无参考图都用它；比例、分辨率去掉文生/图生字样；以前分开设置过的自动沿用原图生视频的模型。",
+    "size": 72597825,
+    "sha256": "B0A36A700CA71F4F0BFFE8E7B3C8C4487FD39D0B13079913F7A0E2EED3EDD859"
 }
