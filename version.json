@@ -1,7 +1,8 @@
 ﻿{
-    "version": "3.0.38",
+    "version": "3.0.39",
     "url": "https://xiushi.xyz/XIUman.zip",
-    "desc": "3.0.38：分镜卡片新增改写按钮，鼠标移上去即可选择「自定义修改」或预设的改写方案单独改写该分镜；「一键改写」设置页可配置改写方案和规范格式示例分镜；改写结果先预览对比、确认后才写回，可手动微调；改写进行中可随时取消；改写时人物锁定、场景和参考图标记始终保持不变。",
-    "size": 72568784,
-    "sha256": "C51F4EE7F1D5AE0CB37D82159485F831F1810298E989B4EE3C0C4DAA33C4816E"
+    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.39/XIUman.zip",
+    "desc": "3.0.39：在线更新改为多条连接同时下载，网络不稳定时速度提升数倍，中途断开或卡住会自动续传；发现新版本时可选择「备用渠道（GitHub）」下载，更新服务器下载失败时也可一键改用 GitHub 渠道重试。",
+    "size": 72583618,
+    "sha256": "6BB7CB94780DA9574EAF03CD3C7CB121EEA44AF553453E23AABA802F73638680"
 }
