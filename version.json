@@ -1,8 +1,8 @@
 ﻿{
-    "version": "3.0.40",
+    "version": "3.0.41",
     "url": "https://xiushi.xyz/XIUman.zip",
-    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.40/XIUman.zip",
-    "desc": "3.0.40：「一键改写」设置新增不合规重试次数；原系统提示词改为「默认改写要求」，未选方案时使用；选用改写方案时只发送方案要求、规范格式和分镜内容；鼠标划过改写按钮不再闪出菜单；操作提示移到窗口顶部居中显示；精简一键改写设置页说明。",
-    "size": 72581887,
-    "sha256": "96DCB57BD2F1DAE02C01ED14474AC78F97C9C144C62A9B9F8607980079B61B69"
+    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.41/XIUman.zip",
+    "desc": "3.0.41：修复分镜未改动、未锁定时改写结果仍被提示「被修改或锁定」而无法写回的问题；改写没写回或一键改写跳过分镜时说明具体原因和分镜号；工具栏一键改写可改写正在生成的分镜；「提示词改写」页并入「审核重试」页。",
+    "size": 72584114,
+    "sha256": "4CEFDAB888EAEFB78CF17E025C09C68E7F62869C2690348A67CC12CC47CCAE23"
 }
