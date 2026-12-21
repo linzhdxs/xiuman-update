@@ -1,8 +1,8 @@
 ﻿{
-    "version": "3.0.39",
+    "version": "3.0.40",
     "url": "https://xiushi.xyz/XIUman.zip",
-    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.39/XIUman.zip",
-    "desc": "3.0.39：在线更新改为多条连接同时下载，网络不稳定时速度提升数倍，中途断开或卡住会自动续传；发现新版本时可选择「备用渠道（GitHub）」下载，更新服务器下载失败时也可一键改用 GitHub 渠道重试。",
-    "size": 72583618,
-    "sha256": "6BB7CB94780DA9574EAF03CD3C7CB121EEA44AF553453E23AABA802F73638680"
+    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.40/XIUman.zip",
+    "desc": "3.0.40：「一键改写」设置新增不合规重试次数；原系统提示词改为「默认改写要求」，未选方案时使用；选用改写方案时只发送方案要求、规范格式和分镜内容；鼠标划过改写按钮不再闪出菜单；操作提示移到窗口顶部居中显示；精简一键改写设置页说明。",
+    "size": 72581887,
+    "sha256": "96DCB57BD2F1DAE02C01ED14474AC78F97C9C144C62A9B9F8607980079B61B69"
 }
