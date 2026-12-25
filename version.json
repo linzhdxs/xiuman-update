@@ -1,8 +1,8 @@
 ﻿{
-    "version": "3.0.42",
+    "version": "3.0.43",
     "url": "https://xiushi.xyz/XIUman.zip",
-    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.42/XIUman.zip",
-    "desc": "3.0.42：即梦 CLI 不再分开设置文生视频和图生视频模型，改成一个「模型」选项，有无参考图都用它；比例、分辨率去掉文生/图生字样；以前分开设置过的自动沿用原图生视频的模型。",
-    "size": 72597825,
-    "sha256": "B0A36A700CA71F4F0BFFE8E7B3C8C4487FD39D0B13079913F7A0E2EED3EDD859"
+    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.43/XIUman.zip",
+    "desc": "3.0.43：导出视频/图片时自动检查项目视频的帧率，帧率不统一或是可变帧率时弹窗统计并列出分镜；可一键统一为 24 帧或 30 帧后导出，效果和剪映重新导出一致，省去手动导出再超分；记住上次选择，全部已是固定 24/30 帧时直接导出；只处理导出副本，原视频不动。",
+    "size": 72651556,
+    "sha256": "11BED6242B77A4AAB077BA06D7F9AF3FD494DD1CBD2FB73FFBBA9B998FAEB256"
 }
