@@ -1,8 +1,8 @@
 ﻿{
-    "version": "3.0.43",
+    "version": "3.0.44",
     "url": "https://xiushi.xyz/XIUman.zip",
-    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.43/XIUman.zip",
-    "desc": "3.0.43：导出视频/图片时自动检查项目视频的帧率，帧率不统一或是可变帧率时弹窗统计并列出分镜；可一键统一为 24 帧或 30 帧后导出，效果和剪映重新导出一致，省去手动导出再超分；记住上次选择，全部已是固定 24/30 帧时直接导出；只处理导出副本，原视频不动。",
-    "size": 72651556,
-    "sha256": "11BED6242B77A4AAB077BA06D7F9AF3FD494DD1CBD2FB73FFBBA9B998FAEB256"
+    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.44/XIUman.zip",
+    "desc": "3.0.44：「设置 → 常规」新增「导出帧率检测」开关，默认关闭，「导出视频/图片」直接复制原文件；需要统一帧率时打开开关，导出前会检测帧率并可统一为 24/30 帧。",
+    "size": 72654707,
+    "sha256": "6E6BA77A2CC2B82FECA6C4D0B859181D01BBAC3F764288A39C590068A440DEF4"
 }
