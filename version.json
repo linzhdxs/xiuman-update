@@ -1,8 +1,8 @@
 ﻿{
-    "version": "3.0.44",
+    "version": "3.0.45",
     "url": "https://xiushi.xyz/XIUman.zip",
-    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.44/XIUman.zip",
-    "desc": "3.0.44：「设置 → 常规」新增「导出帧率检测」开关，默认关闭，「导出视频/图片」直接复制原文件；需要统一帧率时打开开关，导出前会检测帧率并可统一为 24/30 帧。",
-    "size": 72654707,
-    "sha256": "6E6BA77A2CC2B82FECA6C4D0B859181D01BBAC3F764288A39C590068A440DEF4"
+    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.45/XIUman.zip",
+    "desc": "3.0.45：一键改写和分镜改写不再因为改动人物、场景、台词或标签等内容被打回，只检查原分镜引用的参考图和参考音频是否都还在；修复打开「文本模型」设置时删除按钮闪出小窗口的问题。",
+    "size": 72654742,
+    "sha256": "D61786746554A2319B0431B74BB07BE78896F1FF471DF9364707344BE5AD6680"
 }
