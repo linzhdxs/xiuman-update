@@ -1,8 +1,8 @@
 ﻿{
-    "version": "3.0.46",
+    "version": "3.0.47",
     "url": "https://xiushi.xyz/XIUman.zip",
-    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.46/XIUman.zip",
-    "desc": "3.0.46：「导出」菜单新增分镜提示词（修剪用）导出，导出视频时同时生成分镜提示词.txt；LibTV 和小云雀的 Seedance 2.5、Wan 3.0 等模型可带的参考素材数量按官方规格提高；即梦 CLI 的 Seedance 2.0 系列支持最多 3 个参考视频；导入、导出按钮名称精简，「导出视频/图片」改为「导出视频」。",
-    "size": 72660823,
-    "sha256": "98F29704A641B5E8D2F48B3D26C389079A23E5AF29303DD34D3662B15314445D"
+    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.47/XIUman.zip",
+    "desc": "3.0.47：修复网易云搜索失败、下载时好时坏的问题；B站下载线路出错或过慢时自动换备用线路，标题带特殊符号的音频也能正常下载；遇到网络或接口临时故障会自动重试，不再误报成版权限制，也不会留下不完整的音频。",
+    "size": 72666614,
+    "sha256": "38F9633918297C5BDF141A2341795EB2AA7129EA75E460A6C1D91FE9C6E95047"
 }
