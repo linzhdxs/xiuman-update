@@ -1,8 +1,8 @@
 ﻿{
-    "version": "3.0.45",
+    "version": "3.0.46",
     "url": "https://xiushi.xyz/XIUman.zip",
-    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.45/XIUman.zip",
-    "desc": "3.0.45：一键改写和分镜改写不再因为改动人物、场景、台词或标签等内容被打回，只检查原分镜引用的参考图和参考音频是否都还在；修复打开「文本模型」设置时删除按钮闪出小窗口的问题。",
-    "size": 72654742,
-    "sha256": "D61786746554A2319B0431B74BB07BE78896F1FF471DF9364707344BE5AD6680"
+    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.46/XIUman.zip",
+    "desc": "3.0.46：「导出」菜单新增分镜提示词（修剪用）导出，导出视频时同时生成分镜提示词.txt；LibTV 和小云雀的 Seedance 2.5、Wan 3.0 等模型可带的参考素材数量按官方规格提高；即梦 CLI 的 Seedance 2.0 系列支持最多 3 个参考视频；导入、导出按钮名称精简，「导出视频/图片」改为「导出视频」。",
+    "size": 72660823,
+    "sha256": "98F29704A641B5E8D2F48B3D26C389079A23E5AF29303DD34D3662B15314445D"
 }
