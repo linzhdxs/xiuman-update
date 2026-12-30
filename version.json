@@ -1,8 +1,8 @@
 ﻿{
-    "version": "3.0.47",
+    "version": "3.0.48",
     "url": "https://xiushi.xyz/XIUman.zip",
-    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.47/XIUman.zip",
-    "desc": "3.0.47：修复网易云搜索失败、下载时好时坏的问题；B站下载线路出错或过慢时自动换备用线路，标题带特殊符号的音频也能正常下载；遇到网络或接口临时故障会自动重试，不再误报成版权限制，也不会留下不完整的音频。",
-    "size": 72666614,
-    "sha256": "38F9633918297C5BDF141A2341795EB2AA7129EA75E460A6C1D91FE9C6E95047"
+    "github_url": "https://github.com/linzhdxs/xiuman-update/releases/download/v3.0.48/XIUman.zip",
+    "desc": "3.0.48：修复切换 LibTV 账号后，无限画布生图和 Topaz 高清提示「无权访问该项目」的问题，会自动在当前账号下新建画布并继续；下载更新超过 3 分钟未完成时，可点「备用更新」改从 GitHub 下载；发现新版本的弹窗精简为「更新」和「取消」两个按钮。",
+    "size": 72664793,
+    "sha256": "46DD89AEA1F96464D35A8BACE44F236F93B0BA628EC3357D7185892D2F42812B"
 }
